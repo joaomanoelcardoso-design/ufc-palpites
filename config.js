@@ -4,7 +4,7 @@ const EVENT = {
   id: "UFCARABIA",
   titleLine1: "UFC",
   titleLine2: "Arábia Saudita",
-  matchupLabel: "Adesanya x Shara Magomedov",
+    matchupLabel: "Adesanya x Kopylov",
   venue: "Riyadh, Arábia Saudita",
   dateLabel: "5 de dezembro",
   lockTimestamp: "2026-12-05T15:00:00Z", // sábado 05/12, 12h de Brasília (início do preliminar)
@@ -17,7 +17,7 @@ const EVENT = {
     "teste@email.com"
   ],
   fights: [
-    { id:"f1", title:false, weight:"Peso-Médio (Main Event)", a:{name:"Israel Adesanya", rec:"24-6"}, b:{name:"Shara Magomedov", rec:"17-1"} },
+        { id:"f1", title:false, weight:"Peso-Médio (Main Event)", a:{name:"Israel Adesanya", rec:"24-6"}, b:{name:"Roman Kopylov", rec:"16-5"} },
     { id:"f2", title:false, weight:"Meio-Médio (Co-Main)", a:{name:"Ian Machado Garry", rec:"17-2"}, b:{name:"Yaroslav Amosov", rec:"30-1"} },
     { id:"f3", title:false, weight:"Peso-Pena", a:{name:"Luke Riley", rec:"14-0"}, b:{name:"Gabriel Santos", rec:"12-2"} },
     { id:"f4", title:false, weight:"Meio-Médio", a:{name:"Levan Chokheli", rec:"15-3"}, b:{name:"Islam Dulatov", rec:"12-1"} },
